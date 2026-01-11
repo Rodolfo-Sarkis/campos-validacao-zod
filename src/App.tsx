@@ -15,8 +15,6 @@ const registrationSchema = z.object({
   path: ["confirmPassword"],
 });
 
-type RegistrationData = z.infer<typeof registrationSchema>;
-
 export default function App() {
   const [formData, setFormData] = useState({
     email: '',
